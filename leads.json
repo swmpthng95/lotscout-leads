@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "id": "demo-001",
+    "platform": "HiBid",
+    "seller": "Harborview Estates",
+    "sale_id": "2026-12-28",
+    "title": "Estate Contents & Furniture Auction",
+    "region": "Portland, ME",
+    "lot_count": 45,
+    "status": "new"
+  }
+]
